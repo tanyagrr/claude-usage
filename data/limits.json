@@ -1,16 +1,16 @@
 {
- "capturedAt": "2026-12-02T15:21:52.733Z",
+ "capturedAt": "2026-12-02T16:03:15.474Z",
  "plan": "Max",
  "windows": [
   {
    "label": "5-hour limit",
    "percentUsed": 0,
-   "resetsAt": "2026-12-02T20:19:59.882Z"
+   "resetsAt": "2026-12-02T20:20:00.115Z"
   },
   {
    "label": "Weekly · all models",
    "percentUsed": 23,
-   "resetsAt": "2026-12-03T09:59:59.882Z"
+   "resetsAt": "2026-12-03T10:00:00.115Z"
   },
   {
    "label": "Weekly · Fable",
