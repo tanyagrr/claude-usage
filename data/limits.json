@@ -1,21 +1,21 @@
 {
- "capturedAt": "2026-12-02T19:11:31.603Z",
+ "capturedAt": "2026-12-03T20:26:24.166Z",
  "plan": "Max",
  "windows": [
   {
    "label": "5-hour limit",
-   "percentUsed": 2,
-   "resetsAt": "2026-12-02T20:19:59.526Z"
+   "percentUsed": 0,
+   "resetsAt": "2026-12-04T00:29:59.565Z"
   },
   {
    "label": "Weekly · all models",
-   "percentUsed": 23,
-   "resetsAt": "2026-12-03T09:59:59.526Z"
+   "percentUsed": 0,
+   "resetsAt": "2026-12-10T09:59:59.565Z"
   },
   {
    "label": "Weekly · Fable",
    "percentUsed": 0,
-   "resetsAt": "2026-12-03T10:00:00.000Z"
+   "resetsAt": "2026-12-10T10:00:00.000Z"
   }
  ],
  "extraUsage": {
